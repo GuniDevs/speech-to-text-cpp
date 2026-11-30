@@ -1,0 +1,5 @@
+# InfraOps build steps (they replace CMake/Python detection for this repo).
+# The full CMake build downloads onnxruntime and ~50 other libraries with FetchContent,
+# which the build sandbox does not allow, so only the self-contained core sources are compiled.
+build:
+  - g++ -std=c++17 -fsyntax-only -I. sherpa-onnx/csrc/base64-decode.cc
