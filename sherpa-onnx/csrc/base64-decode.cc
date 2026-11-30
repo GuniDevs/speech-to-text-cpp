@@ -36,7 +36,7 @@ std::string Base64Decode(const std::string &s) {
     SHERPA_ONNX_EXIT(-1);
   }
 
-  int32_t n = static_cast<int32_t>(s.size()) / 4 * 3 + padding;
+  int32_t n = static_cast<int32_t>(s.size()) / 4 * 3;
 
   std::string ans;
   ans.reserve(n);
